@@ -1,0 +1,5 @@
+{
+  "global": {
+    "ctrl-shift-m": { "command": "pane.split", "args": { "direction": "right", "mod": "pitwall", "props": { "fit": "third" } } }
+  }
+}
